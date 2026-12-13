@@ -1,0 +1,21 @@
+{
+  "bounds": {
+    "envelope": "sound_age",
+    "U": 3.0,
+    "W": 2.95,
+    "A_honest": 6.2,
+    "A_any": 8.8,
+    "beta_p": 1.25,
+    "beta_v": 0.5,
+    "T_net_max": 0.15,
+    "ego_err_p": 0.4,
+    "ego_err_v": 1.1,
+    "sender_err_p": 0.4,
+    "sender_err_v": 1.1,
+    "d_safe": 1.5,
+    "h": 0.4,
+    "M": 8,
+    "slew": 0.4,
+    "T_net_max_adverse": 0.27
+  }
+}
